@@ -1,0 +1,364 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(250, 246, 241);
+}
+
+#encabezado{
+    background-color: rgb(38, 38, 38);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 5px;
+
+}
+#menu-principal ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 0;
+}
+
+#menu-principal ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(216, 67, 21);
+    padding: 6px 12px;
+    border-radius: 4px;
+
+}
+#contenido{
+    margin: 20px auto;
+    max-width: 900px;
+    padding: 0 20px;
+
+}
+
+.seccion{
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+.tarjeta{
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 4px;
+    text-align: center;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+}
+.galeria{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.espacio-imagen{
+    width: 100%;
+    height: 170px;
+    border-radius: 4px;
+    background-color: rgb(253, 236, 226);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.espacio-imagen img{
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.detalle-producto{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.detalle-imagen{
+    flex: 0 0 220px;
+    width: 220px;
+    height: 220px;
+    border-radius: 4px;
+    background-color: rgb(253, 236, 226);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.detalle-imagen img{
+    max-width: 85%;
+    max-height: 85%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.detalle-info{
+    flex: 1 1 300px;
+    min-width: 250px;
+}
+
+.espacio-imagen.video{
+    height: 200px;
+    background-color: rgb(38, 38, 38);
+}
+
+.seccion-fondo{
+    position: relative;
+    overflow: hidden;
+    min-height: 320px;
+    padding: 0;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.medio-fondo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.fondo-overlay{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 30px 35px;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: rgb(255, 255, 255);
+}
+
+.precio{
+    display: inline-block;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    background-color: rgb(216, 67, 21);
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin: 8px 0;
+}
+
+.btn-comprar{
+    display: inline-block;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(38, 38, 38);
+    padding: 8px 16px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: auto;
+}
+
+.btn-comprar:hover{
+    background-color: rgb(216, 67, 21);
+}
+
+#pie{
+    background-color: rgb(38, 38, 38);
+    text-align: center;
+    padding: 15px;
+    color: rgb(255, 255, 255);
+}
+
+body { margin: 8px; line-height: normal; }
+button.btn-comprar { font-size: 0.85em; }
+h1, h2, h3 { font-weight: bold; }
+h1 { font-size: 2em; margin: 0.67em 0; }
+h2 { font-size: 1.5em; margin: 0.83em 0; }
+h3 { font-size: 1.17em; margin: 1em 0; }
+p { margin: 1em 0; }
+
+.app{
+    min-height: 100vh;
+    background-color: rgb(250, 246, 241);
+}
+
+#menu-principal ul{
+    align-items: center;
+}
+
+#menu-principal ul li a.activo{
+    background-color: rgb(255, 255, 255);
+    color: rgb(216, 67, 21);
+}
+
+.btn-comprar:hover{
+    color: rgb(255, 255, 255);
+}
+
+.btn-salir,
+.btn-tema{
+    border: 1px solid rgb(216, 67, 21);
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    padding: 5px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-tema{
+    margin-bottom: 10px;
+}
+
+.categorias{
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.categorias li button{
+    color: rgb(216, 67, 21);
+    background-color: rgb(255, 255, 255);
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid rgb(216, 67, 21);
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.categorias li button.activa,
+.categorias li button:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgb(216, 67, 21);
+}
+
+.btn-favorito{
+    border: 1px solid rgb(221, 221, 221);
+    background-color: rgb(253, 236, 226);
+    color: rgb(38, 38, 38);
+    padding: 6px 10px;
+    margin: 0 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-favorito.activo{
+    background-color: rgb(216, 67, 21);
+    color: rgb(255, 255, 255);
+}
+
+.mensaje-exito{
+    color: rgb(25, 135, 84);
+    font-weight: bold;
+}
+
+.mensaje-error{
+    color: rgb(220, 53, 69);
+    font-weight: bold;
+}
+
+.item-carrito{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid rgb(221, 221, 221);
+    padding: 10px 0;
+}
+
+.item-carrito img{
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    background-color: rgb(253, 236, 226);
+    border-radius: 4px;
+}
+
+.item-info{
+    flex: 1;
+}
+
+.item-info h3{
+    margin: 0;
+}
+
+.btn-quitar{
+    border: none;
+    border-radius: 4px;
+    background-color: rgb(38, 38, 38);
+    color: rgb(255, 255, 255);
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+.item-subtotal{
+    font-weight: bold;
+    min-width: 90px;
+    text-align: right;
+}
+
+.total-carrito{
+    text-align: right;
+    font-size: 1.2em;
+}
+
+.app.tema-oscuro{
+    background-color: rgb(24, 24, 24);
+    color: rgb(235, 235, 235);
+}
+
+.tema-oscuro .seccion,
+.tema-oscuro .tarjeta{
+    background-color: rgb(45, 45, 45);
+    color: rgb(235, 235, 235);
+    border-color: rgb(80, 80, 80);
+}
+
+.tema-oscuro .btn-comprar{
+    background-color: rgb(216, 67, 21);
+}
+
+.tema-oscuro .form-label{
+    color: rgb(235, 235, 235);
+}
+
+.tema-oscuro .seccion a:not(.btn-comprar){
+    color: rgb(255, 150, 110);
+}
+
+@media (max-width: 600px){
+
+    #menu-principal ul{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .tarjeta{
+        width: 100%;
+    }
+
+    .detalle-producto{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .seccion-fondo{
+        min-height: 220px;
+    }
+
+    .fondo-overlay{
+        padding: 20px;
+    }
+
+}

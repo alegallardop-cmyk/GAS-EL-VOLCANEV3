@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS gas_el_volcan;
