@@ -1,19 +1,22 @@
+import Row from 'react-bootstrap/Row'
+import Col from 'react-bootstrap/Col'
 import TarjetaProducto from './TarjetaProducto'
 
 function GaleriaProductos({ productos }) {
   return (
-    <div className="galeria">
+    <Row xs={1} sm={2} lg={3} className="g-3 justify-content-center">
       {productos.map((producto) => (
-        <TarjetaProducto
-          key={producto.id}
-          id={producto.id}
-          imagen={producto.imagen}
-          titulo={producto.titulo}
-          descripcion={producto.descripcion}
-          precio={producto.precio}
-        />
+        <Col key={producto.id} className="d-flex justify-content-center">
+          <TarjetaProducto
+            id={producto.id}
+            imagen={producto.imagen}
+            titulo={producto.titulo}
+            descripcion={producto.descripcion}
+            precio={producto.precio}
+          />
+        </Col>
       ))}
-    </div>
+    </Row>
   )
 }
 
