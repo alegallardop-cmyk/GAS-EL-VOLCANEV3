@@ -1,12 +1,13 @@
 # Gas El Volcán – React
 
 ## Cómo ejecutar
-1. Levantar el backend (proyecto Spring Boot `Gas-el-volcan`) en `http://localhost:8080`.
+1. Levantar el backend (carpeta `Backend`) en `http://localhost:8080`.
 2. Levantar este proyecto:
 ```bash
 npm install
 npm run dev
 npx vitest run
+npm run coverage
 ```
 
 ## Conexión con el backend
