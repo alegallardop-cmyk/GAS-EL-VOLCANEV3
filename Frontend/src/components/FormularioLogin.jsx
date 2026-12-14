@@ -48,6 +48,7 @@ function FormularioLogin({ iniciarSesion }) {
         <Form.Control
           type="email"
           name="correo"
+          autoComplete="email"
           placeholder="ejemplo@correo.com"
           value={datos.correo}
           onChange={cambiar}
@@ -61,6 +62,7 @@ function FormularioLogin({ iniciarSesion }) {
         <Form.Control
           type="password"
           name="clave"
+          autoComplete="current-password"
           placeholder="Mínimo 8 caracteres"
           value={datos.clave}
           onChange={cambiar}

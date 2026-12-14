@@ -31,28 +31,28 @@ function FormularioCheckout({ confirmarPedido }) {
     <Form noValidate onSubmit={enviar}>
       <Form.Group className="mb-3" controlId="formNombreDespacho">
         <Form.Label>Nombre de quien recibe:</Form.Label>
-        <Form.Control type="text" name="nombre" value={datos.nombre}
+        <Form.Control type="text" name="nombre" autoComplete="name" value={datos.nombre}
           onChange={cambiar} isInvalid={!!errores.nombre} />
         <Form.Control.Feedback type="invalid">{errores.nombre}</Form.Control.Feedback>
       </Form.Group>
 
       <Form.Group className="mb-3" controlId="formTelefonoDespacho">
         <Form.Label>Teléfono de contacto:</Form.Label>
-        <Form.Control type="tel" name="telefono" placeholder="912345678" value={datos.telefono}
+        <Form.Control type="tel" name="telefono" placeholder="912345678" autoComplete="tel-national" value={datos.telefono}
           onChange={cambiar} isInvalid={!!errores.telefono} />
         <Form.Control.Feedback type="invalid">{errores.telefono}</Form.Control.Feedback>
       </Form.Group>
 
       <Form.Group className="mb-3" controlId="formDireccionDespacho">
         <Form.Label>Dirección de despacho:</Form.Label>
-        <Form.Control type="text" name="direccion" value={datos.direccion}
+        <Form.Control type="text" name="direccion" autoComplete="street-address" value={datos.direccion}
           onChange={cambiar} isInvalid={!!errores.direccion} />
         <Form.Control.Feedback type="invalid">{errores.direccion}</Form.Control.Feedback>
       </Form.Group>
 
       <Form.Group className="mb-3" controlId="formComunaDespacho">
         <Form.Label>Comuna:</Form.Label>
-        <Form.Select name="comuna" value={datos.comuna} onChange={cambiar} isInvalid={!!errores.comuna}>
+        <Form.Select name="comuna" autoComplete="address-level2" value={datos.comuna} onChange={cambiar} isInvalid={!!errores.comuna}>
           <option value="">Seleccione una comuna</option>
           {comunas.map((c) => (
             <option key={c} value={c}>{c}</option>

@@ -48,7 +48,7 @@ function FormularioProducto({ productoInicial, guardarProducto, cancelar }) {
   }
 
   return (
-    <Form noValidate onSubmit={enviar}>
+    <Form noValidate autoComplete="off" onSubmit={enviar}>
       <Form.Group className="mb-3" controlId="formTitulo">
         <Form.Label>Nombre del producto:</Form.Label>
         <Form.Control type="text" name="titulo" placeholder="Ej: Cilindro de gas 45 kg"
@@ -87,8 +87,15 @@ function FormularioProducto({ productoInicial, guardarProducto, cancelar }) {
 
       <Form.Group className="mb-3" controlId="formUso">
         <Form.Label>Uso recomendado:</Form.Label>
-        <Form.Control type="text" name="uso" placeholder="Ej: Restaurantes y calderas"
+        <Form.Control type="text" name="uso" placeholder="Ej: Restaurantes y calderas" list="usos-sugeridos"
           value={datos.uso} onChange={cambiar} />
+        <datalist id="usos-sugeridos">
+          <option value="Cocinas pequeñas y calefont" />
+          <option value="Cocinas, calefont y estufas" />
+          <option value="Locales comerciales y restaurantes" />
+          <option value="Calderas y uso industrial" />
+        </datalist>
+        <Form.Text muted>Escribe o elige una sugerencia de la lista.</Form.Text>
       </Form.Group>
 
       {mensajeError && <p className="mensaje-error">{mensajeError}</p>}
